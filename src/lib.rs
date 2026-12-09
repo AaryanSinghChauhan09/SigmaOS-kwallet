@@ -1,5 +1,9 @@
 //! SigmaOS-kwallet — backend-dispatch library.
+//!
+//! Plus a KDE Wallet model: folder skeleton, entry attribute maps,
+//! CRUD with lock gating, custom folders, name/path validation.
 #![forbid(unsafe_code)]
+pub mod wallet;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
