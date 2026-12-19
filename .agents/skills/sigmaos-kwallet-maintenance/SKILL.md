@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kwallet-maintenance
-description: Maintain SigmaOS-kwallet (system): KWallet
+description: "Maintain SigmaOS-kwallet (system): KWallet"
 ---
 
 # SigmaOS-kwallet Maintenance & Parity Skill
