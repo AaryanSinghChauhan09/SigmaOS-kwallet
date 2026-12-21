@@ -3,7 +3,7 @@ name = "SigmaOS-kwallet"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "KWallet"
+description = "KDE Wallet model — folder/entry structure, locking"
 upstream = []
 
 [contract]
