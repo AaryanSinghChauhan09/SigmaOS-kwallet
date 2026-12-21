@@ -7,7 +7,7 @@ description = "KDE Wallet model — folder/entry structure, locking"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-kwallet"]
 depends_on = []
 
 [maturity]
