@@ -4,7 +4,7 @@ KWallet
 
 ## Overview
 
-`SigmaOS-kwallet` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-kwallet` — KDE Wallet model — folder/entry structure, locking. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
