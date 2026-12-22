@@ -4,7 +4,7 @@ KWallet
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-kwallet`
 - **Maturity:** Implemented
 - **Language:** rust
 
