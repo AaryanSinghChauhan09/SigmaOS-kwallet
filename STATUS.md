@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** KWallet
+- **Description:** KDE Wallet model — folder/entry structure, locking
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-kwallet` · Version `0.1.0` · Kind `security` · Category `Security`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
