@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! kwallet — multicall CLI over system backend(s).
 use std::env;
 use std::ffi::OsString;
