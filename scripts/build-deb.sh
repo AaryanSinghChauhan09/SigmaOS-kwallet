@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-kwallet"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-kwallet" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_kwallet" \
         "${STAGE}/usr/bin/sigmaos-kwallet"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-kwallet/copyright"
