@@ -1,6 +1,7 @@
 ## SigmaOS-kwallet
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kwallet — Development Plan
 - [kwallet_Wiki](kwallet_Wiki.md) — SigmaOS-kwallet Component Wiki
 
 ## Fleet
